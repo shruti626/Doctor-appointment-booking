@@ -1,0 +1,103 @@
+.profile-page {
+  padding: 2rem 1.5rem 4rem;
+}
+
+.back-btn {
+  margin-bottom: 2rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .profile-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.profile-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.doctor-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+}
+
+@media (min-width: 768px) {
+  .doctor-header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.doctor-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow: var(--shadow-md);
+}
+
+.doctor-info .title {
+  margin-bottom: 0.5rem;
+}
+
+.detail-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--primary-light);
+  color: var(--primary-hover);
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.doctor-stats {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.icon-warning { color: var(--warning-color); fill: var(--warning-color); }
+.icon-primary { color: var(--primary-color); }
+
+.doctor-about, .doctor-reviews {
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+}
+
+.doctor-about p {
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.profile-sidebar {
+  position: sticky;
+  top: 6rem;
+}
+
+.not-found {
+  text-align: center;
+  padding: 6rem 0;
+}
